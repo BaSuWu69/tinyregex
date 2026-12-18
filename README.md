@@ -1,5 +1,3 @@
-# test
-line2
 # tinyregex
 
 A small regular-expression engine in modern C++17, built from scratch on **Thompson's NFA construction**, plus `tre`, a grep-style command-line tool that uses it.
